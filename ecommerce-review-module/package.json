@@ -1,0 +1,18 @@
+{
+  "name": "ecommerce-review-module",
+  "version": "1.0.0",
+  "description": "MERN Stack Review & Rating Module for E-Commerce",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": ["mern", "ecommerce", "reviews", "ratings"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
